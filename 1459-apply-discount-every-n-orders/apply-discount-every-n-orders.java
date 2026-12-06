@@ -27,3 +27,7 @@ class Cashier {
         return bill;
     }
 }
+/*bject will be instantiated and called as such:
+ * Cashier obj = new Cashier(n, discount, products, prices);
+ * double param_1 = obj.getBill(product,amount);
+ */
